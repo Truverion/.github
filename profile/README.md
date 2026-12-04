@@ -1,24 +1,36 @@
-# Truverion
+<h1 align="center">Truverion</h1>
 
-Identity verification SDKs and sample applications for Linux, Android, and iOS.
+<p align="center"><strong>Face and identity document verification SDKs</strong></p>
 
-[Developer documentation](https://docs.truverion.tech) · [Website](https://truverion.tech)
+<p align="center">Build face matching, liveness checks, and ID scanning into Linux, Android, and iOS applications.</p>
 
-## What you can build
+<p align="center">
+  <a href="https://docs.truverion.tech"><strong>Developer documentation</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://truverion.tech">Truverion website</a>
+</p>
 
-| SDK | What it does |
-| --- | --- |
-| Face Recognition | Compare two face images or search a gallery of enrolled faces. |
-| Face Liveness Detection | Check whether a presented face is live. |
-| ID Document Recognition | Scan supported identity documents and extract their fields. |
-| ID Document Liveness Detection | Assess whether a physically present document is being shown during capture. |
+## SDK capabilities
 
-## Explore the demos
+| Capability | What you can build |
+| :--- | :--- |
+| **Face Recognition** | Verify a selfie against a reference portrait with 1:1 matching, or identify a face against an enrolled gallery with 1:N search. |
+| **Face Liveness Detection** | Check whether a face presented to the camera is live during verification. |
+| **ID Document Recognition** | Scan supported identity documents and extract their fields. |
+| **ID Document Liveness Detection** | Check for the presence of a physical identity document during capture. |
+
+## Choose a platform
 
 | Platform | Sample applications |
-| --- | --- |
-| Linux | Face Recognition, Face Liveness Detection, ID Document Recognition, ID Document Liveness Detection |
-| Android | Face Recognition and Liveness, Face Recognition and Liveness with Attribute Analysis, ID Document Recognition |
-| iOS | Face Verify, ID Scan |
+| :--- | :--- |
+| **Linux** | Face Recognition · Face Liveness Detection · ID Document Recognition · ID Document Liveness Detection |
+| **Android** | Face Recognition and Liveness · Face Recognition and Liveness with Attribute Analysis · ID Document Recognition |
+| **iOS** | Face Verify · ID Scan |
 
-Visit the [developer documentation](https://docs.truverion.tech) for SDK selection, setup, integration guides, and support.
+## Start with a workflow
+
+- **Match a selfie to an ID portrait.** Capture a selfie, scan an identity document, and compare the selfie with the document portrait.
+- **Identify an enrolled face.** Register reference faces and search the gallery for a match.
+- **Evaluate liveness.** Run face liveness during selfie capture or document liveness during an ID check.
+
+For platform compatibility, SDK setup, and integration guides, visit the [Truverion developer documentation](https://docs.truverion.tech).
