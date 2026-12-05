@@ -19,11 +19,20 @@
 | **ID Document Recognition** | Scan supported identity documents and extract their fields. |
 | **ID Document Liveness Detection** | Check for the presence of a physical identity document during capture. |
 
-## Choose a platform
+## Linux SDK demos
+
+| Repository | What you can try |
+| :--- | :--- |
+| [Face Recognition](https://github.com/Truverion/Truverion-Face-Recognition-Demo) | Compare two face images and review the match score. |
+| [Face Liveness Detection](https://github.com/Truverion/Truverion-Face-Liveness-Detection-Demo) | Check a face image for signs of a presentation attack. |
+| [Face Identification](https://github.com/Truverion/Truverion-Face-Identification-Demo) | Search a gallery of enrolled faces with 1:N matching. |
+| [ID Document Recognition](https://github.com/Truverion/Truverion-ID-Document-Recognition-Demo) | Extract fields from one or both sides of a supported document. |
+| [ID Document Liveness Detection](https://github.com/Truverion/Truverion-ID-Document-Liveness-Detection-Demo) | Check document images for signs of screen replay, portrait replacement, or printed copies. |
+
+## Mobile sample applications
 
 | Platform | Sample applications |
 | :--- | :--- |
-| **Linux** | Face Recognition · Face Liveness Detection · ID Document Recognition · ID Document Liveness Detection |
 | **Android** | Face Recognition and Liveness · Face Recognition and Liveness with Attribute Analysis · ID Document Recognition |
 | **iOS** | Face Verify · ID Scan |
 
