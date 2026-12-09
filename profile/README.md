@@ -23,18 +23,21 @@
 
 | Repository | What you can try |
 | :--- | :--- |
-| [Face Recognition](https://github.com/Truverion/Truverion-Face-Recognition-Demo) | Compare two face images and review the match score. |
-| [Face Liveness Detection](https://github.com/Truverion/Truverion-Face-Liveness-Detection-Demo) | Check a face image for signs of a presentation attack. |
+| [Face Recognition](https://github.com/Truverion/Truverion-Face-Recognition-Demo) | Compare two face images and review their similarity score. Updated sample pending. |
+| [Face Liveness Detection](https://github.com/Truverion/Truverion-Face-Liveness-Detection-Demo) | Evaluate a face image for signs of a presentation attack. Updated sample pending. |
 | [Face Identification](https://github.com/Truverion/Truverion-Face-Identification-Demo) | Search a gallery of enrolled faces with 1:N matching. |
-| [ID Document Recognition](https://github.com/Truverion/Truverion-ID-Document-Recognition-Demo) | Extract fields from one or both sides of a supported document. |
-| [ID Document Liveness Detection](https://github.com/Truverion/Truverion-ID-Document-Liveness-Detection-Demo) | Check document images for signs of screen replay, portrait replacement, or printed copies. |
+| [ID Document Recognition](https://github.com/Truverion/Truverion-ID-Document-Recognition-Demo) | Scan a supported identity document and extract its fields. Updated sample pending. |
+| [ID Document Liveness Detection](https://github.com/Truverion/Truverion-ID-Document-Liveness-Detection-Demo) | Evaluate a captured identity document for signs of a presentation attack. Updated sample pending. |
 
 ## Mobile sample applications
 
-| Platform | Sample applications |
-| :--- | :--- |
-| **Android** | Face Recognition and Liveness · Face Recognition and Liveness with Attribute Analysis · ID Document Recognition |
-| **iOS** | Face Verify · ID Scan |
+| Platform | Sample | What you can try |
+| --- | --- | --- |
+| Android | [Face Verification](https://github.com/Truverion/Truverion-Face-Android-Demo) | Face registration, recognition, and liveness |
+| Android | [Face Verification Pro](https://github.com/Truverion/Truverion-Face-Pro-Android-Demo) | Recognition, liveness, and face analysis |
+| Android | [ID Scan](https://github.com/Truverion/Truverion-ID-Recognition-Android) | Camera or photo-based document recognition |
+| iOS | [Face Verify](https://github.com/Truverion/Truverion-Face-iOS) | Face registration, live matching, and liveness |
+| iOS | [ID Scan](https://github.com/Truverion/Truverion-ID-Scan-iOS) | Document capture and extracted fields |
 
 ## Start with a workflow
 
