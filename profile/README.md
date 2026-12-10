@@ -1,23 +1,38 @@
-<h1 align="center">Truverion</h1>
-
-<p align="center"><strong>Face and identity document verification SDKs</strong></p>
-
-<p align="center">Build face matching, liveness checks, and ID scanning into Linux, Android, and iOS applications.</p>
-
 <p align="center">
-  <a href="https://docs.truverion.tech"><strong>Developer documentation</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://truverion.tech">Truverion website</a>
+  <a href="https://truverion.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/truverion-logo-dark.svg">
+      <img src="assets/truverion-logo.svg" alt="Truverion" width="270">
+    </picture>
+  </a>
 </p>
 
-## SDK capabilities
+<h1 align="center">Truverion SDKs</h1>
 
-| Capability | What you can build |
-| :--- | :--- |
-| **Face Recognition** | Verify a selfie against a reference portrait with 1:1 matching, or identify a face against an enrolled gallery with 1:N search. |
-| **Face Liveness Detection** | Check whether a face presented to the camera is live during verification. |
-| **ID Document Recognition** | Scan supported identity documents and extract their fields. |
-| **ID Document Liveness Detection** | Check for the presence of a physical identity document during capture. |
+<p align="center">Build face matching, liveness checks, and ID document scanning into Linux, Android, and iOS applications.</p>
+
+<p align="center">
+  <a href="https://docs.truverion.tech/"><strong>Developer documentation</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://docs.truverion.tech/get-started/choose-an-sdk">Choose an SDK</a>
+  &nbsp;·&nbsp;
+  <a href="https://docs.truverion.tech/resources-and-support/demos-and-downloads">Demos and downloads</a>
+</p>
+
+## What you can build
+
+| SDK | Use it to |
+| --- | --- |
+| [Face Recognition](https://docs.truverion.tech/face-biometrics/face-recognition-sdk) | Compare a selfie with a reference portrait, or search an enrolled gallery. |
+| [Face Liveness Detection](https://docs.truverion.tech/face-biometrics/face-liveness-detection-sdk) | Assess liveness during face capture. |
+| [ID Document Recognition](https://docs.truverion.tech/id-documents/id-document-recognition-sdk) | Recognize supported documents and extract available fields and portraits. |
+| [ID Document Liveness Detection](https://docs.truverion.tech/id-documents/id-document-liveness-detection-sdk) | Check a document capture for signs of a presentation attack. |
+
+## Get started
+
+1. Check [platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) for your target device and build environment.
+2. Open a sample below and follow its README to install and activate the matching SDK.
+3. Run the sample, then follow a guide to [match a selfie to an ID portrait](https://docs.truverion.tech/build-a-workflow/match-a-selfie-to-an-id-portrait) or [implement 1:N face identification](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification).
 
 ## Linux SDK demos
 
@@ -39,10 +54,36 @@
 | iOS | [Face Verify](https://github.com/Truverion/Truverion-Face-iOS) | Face registration, live matching, and liveness |
 | iOS | [ID Scan](https://github.com/Truverion/Truverion-ID-Scan-iOS) | Document capture and extracted fields |
 
-## Start with a workflow
+## Contact & Support
 
-- **Match a selfie to an ID portrait.** Capture a selfie, scan an identity document, and compare the selfie with the document portrait.
-- **Identify an enrolled face.** Register reference faces and search the gallery for a match.
-- **Evaluate liveness.** Run face liveness during selfie capture or document liveness during an ID check.
+### 📘 Truverion Product Documentation
 
-For platform compatibility, SDK setup, and integration guides, visit the [Truverion developer documentation](https://docs.truverion.tech).
+<p>
+  <a href="https://docs.truverion.tech/"><img src="assets/readme/product-documentation.svg" width="64" height="64" alt="Open Truverion developer documentation"></a>
+</p>
+
+### 🌐 Visit [Truverion](https://truverion.tech)
+
+<p>
+  <a href="https://truverion.tech"><img src="assets/contact/website-circle.svg" width="32" height="32" alt="Truverion Website"></a>
+  &ensp;
+  <a href="https://www.linkedin.com/company/truverion"><img src="assets/contact/linkedin-circle.svg" width="32" height="32" alt="Truverion LinkedIn"></a>
+  &ensp;
+  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="assets/contact/facebook-circle.svg" width="32" height="32" alt="Truverion Facebook"></a>
+  &ensp;
+  <a href="https://x.com/Truverion"><img src="assets/contact/x-circle.svg" width="32" height="32" alt="Truverion X"></a>
+</p>
+
+### ✉️ Contact us
+
+Contact Truverion for SDK access, licensing, or deployment support.
+
+<p>
+  <a href="mailto:contact@truverion.tech"><img src="https://img.shields.io/static/v1?label=Email&amp;message=contact%40truverion.tech&amp;logo=maildotru&amp;style=flat&amp;labelColor=343840&amp;color=17658F&amp;logoColor=white" height="20" alt="Email: contact@truverion.tech"></a>
+  &ensp;
+  <a href="https://wa.me/17062541372"><img src="https://img.shields.io/static/v1?label=WhatsApp&amp;message=%2B1%20%28706%29%20254-1372&amp;logo=whatsapp&amp;style=flat&amp;labelColor=343840&amp;color=17658F&amp;logoColor=white" height="20" alt="WhatsApp: +1 (706) 254-1372"></a>
+  &ensp;
+  <a href="https://t.me/truverion"><img src="https://img.shields.io/static/v1?label=Telegram&amp;message=%40truverion&amp;logo=telegram&amp;style=flat&amp;labelColor=343840&amp;color=17658F&amp;logoColor=white" height="20" alt="Telegram: @truverion"></a>
+</p>
+
+[Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
