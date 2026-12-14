@@ -31,7 +31,7 @@
 
 ## Try a demo
 
-Open a demo README and use its **Download the demo** link for the runnable project. Each README lists the installation and licensing requirements.
+Demo project ZIPs are available by request. Choose a demo below to request download access and review its installation and licensing requirements.
 
 ### Linux
 
