@@ -63,10 +63,10 @@ Open a demo README to download the project ZIP and find the installation and lic
 
 Contact us to evaluate Truverion, request SDK access, or get help with an integration.
 
-**Email** [contact@truverion.tech](mailto:contact@truverion.tech)  
-**WhatsApp** [+1 (706) 254-1372](https://wa.me/17062541372)  
-**Telegram** [@truverion](https://t.me/truverion)
+<img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/email.svg" width="14" height="14" alt="">&nbsp; **Email** [contact@truverion.tech](mailto:contact@truverion.tech)  
+<img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/whatsapp.svg" width="14" height="14" alt="">&nbsp; **WhatsApp** [+1 (706) 254-1372](https://wa.me/17062541372)  
+<img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/telegram.svg" width="14" height="14" alt="">&nbsp; **Telegram** [@truverion](https://t.me/truverion)
 
 [Developer documentation](https://docs.truverion.tech/) · [Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
 
-[Website](https://truverion.tech) · [LinkedIn](https://www.linkedin.com/company/truverion) · [Facebook](https://www.facebook.com/share/1FbpXN8z6x/) · [X](https://x.com/Truverion)
+<img src="assets/contact/website-circle.svg" width="14" height="14" alt="">&nbsp; [Website](https://truverion.tech) · <img src="assets/contact/linkedin-circle.svg" width="14" height="14" alt="">&nbsp; [LinkedIn](https://www.linkedin.com/company/truverion) · <img src="assets/contact/facebook-circle.svg" width="14" height="14" alt="">&nbsp; [Facebook](https://www.facebook.com/share/1FbpXN8z6x/) · <img src="assets/contact/x-circle.svg" width="14" height="14" alt="">&nbsp; [X](https://x.com/Truverion)
