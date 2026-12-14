@@ -31,7 +31,7 @@
 
 ## Try a demo
 
-Open a demo README to download the project ZIP and find the installation and licensing instructions.
+Open a demo README and use its **Download the demo** link for the runnable project. Each README lists the installation and licensing requirements.
 
 ### Linux
 
@@ -56,7 +56,7 @@ Open a demo README to download the project ZIP and find the installation and lic
 ## Plan an integration
 
 1. Check [platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) for your target device and build environment.
-2. Open a sample below and follow its README to install and activate the matching SDK.
+2. [Pick a demo](#try-a-demo) and follow its README to install and activate the matching SDK.
 3. Run the sample, then follow a guide to [match a selfie to an ID portrait](https://docs.truverion.tech/build-a-workflow/match-a-selfie-to-an-id-portrait) or [implement 1:N face identification](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification).
 
 ## Contact & Support
