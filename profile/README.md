@@ -67,6 +67,20 @@ Demo project ZIPs are available by request. Choose a demo below to request downl
 2. [Pick a demo](#try-a-demo) and follow its README to install and activate the matching SDK.
 3. Run the sample, then follow a guide to [match a selfie to an ID portrait](https://docs.truverion.tech/build-a-workflow/match-a-selfie-to-an-id-portrait) or [implement 1:N face identification](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification).
 
+## SDK Licensing and Evaluation
+
+Truverion offers flexible deployment options for businesses
+integrating biometric identity verification into their applications.
+
+- 30-day evaluation license
+- Perpetual commercial licensing
+- One-time payment
+- Unlimited verification within licensed deployments
+- Offline and on-premises processing
+
+[Explore Pricing and Licensing](https://truverion.tech/pricing/) ·
+[Request a Free Trial](https://truverion.tech/contact-us/)
+
 ## Contact & Support
 
 Contact us to evaluate Truverion, request SDK access, or get help with an integration.
