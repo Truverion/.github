@@ -7,9 +7,17 @@
   </a>
 </p>
 
-<h1 align="center">Face and ID document verification SDKs</h1>
+<h1 align="center">Identity Verification SDKs for Face Recognition and ID Documents</h1>
 
 <p align="center">Integrate face matching, liveness detection, and document recognition into Linux, Android, and iOS applications.</p>
+
+<p align="center">
+  Offline processing · On-premises deployment · Perpetual licensing
+</p>
+
+<p align="center">
+  Linux · Android · iOS
+</p>
 
 <p align="center">
   <a href="https://docs.truverion.tech/"><strong>Developer documentation</strong></a>
