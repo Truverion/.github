@@ -39,6 +39,20 @@
 
 ## Try a demo
 
+### Try it in your browser
+
+These demos send submitted images to Truverion’s server. Use sample documents with fictional details and only photos you have permission to share.
+
+| Hugging Face Space | What to try |
+| --- | --- |
+| [Face Verification](https://huggingface.co/spaces/Truverion/Face-Verification-Demo) | Compare two portraits and review the similarity score. |
+| [Face Liveness Detection](https://huggingface.co/spaces/Truverion/Face-Liveness-Detection-Demo) | Check a portrait for signs of a presentation attack. |
+| [ID Document Recognition](https://huggingface.co/spaces/Truverion/ID-Document-Recognition-Demo) | Extract text from a sample ID and review the fields. |
+
+For **ID Document Liveness Detection**, [request the Linux demo](https://github.com/Truverion/Truverion-ID-Document-Liveness-Detection-Demo#download-the-demo) to evaluate screen replays and printed copies locally.
+
+### Run a demo locally
+
 Demo project ZIPs are available by request. Choose a demo below to request download access and review its installation and licensing requirements.
 
 ### Linux
@@ -72,7 +86,7 @@ Demo project ZIPs are available by request. Choose a demo below to request downl
 Truverion offers flexible deployment options for businesses
 integrating biometric identity verification into their applications.
 
-- 30-day evaluation license
+- 30-day evaluation licenses for Linux and Android. Contact us about iOS evaluation options.
 - Perpetual commercial licensing
 - One-time payment
 - Unlimited verification within licensed deployments
